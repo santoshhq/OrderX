@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906955845430",
+    "project_id": "orderx-7b198",
+    "storage_bucket": "orderx-7b198.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906955845430:android:0031a97341c5673badcd97",
+        "android_client_info": {
+          "package_name": "com.example.orderx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACye4VPSxeo9D_ne995lx25LiE8iG_xFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
